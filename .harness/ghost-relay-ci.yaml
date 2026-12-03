@@ -1,8 +1,8 @@
 pipeline:
   name: Ghost Relay CI
   identifier: Ghost_Relay_CI
-  projectIdentifier: ATTest
-  orgIdentifier: sandboxtraining
+  projectIdentifier: Debsmita-project
+  orgIdentifier: Debsmita-demo
   description: Test, package, and publish the Ghost Relay frontend image.
   tags:
     app: sample-app
