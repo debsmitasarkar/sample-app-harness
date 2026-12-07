@@ -9,8 +9,8 @@ pipeline:
   properties:
     ci:
       codebase:
-        connectorRef: congratulations
-        repoName: sample-app
+        connectorRef: Github-connector
+        repoName: sample-app-harness
         build: <+input>
   stages:
     - stage:
@@ -68,8 +68,8 @@ pipeline:
                       commit=$(git rev-parse HEAD)
                       docker build --pull --progress=plain --platform linux/arm64 \
                         --label "org.opencontainers.image.revision=$commit" \
-                        --label "org.opencontainers.image.source=https://github.com/congr-atul-ations/sample-app" \
-                        --tag "atltvri/sample-app:hrns-sha-$commit" .
+                        --label "org.opencontainers.image.source=https://github.com/debsmitasarkar/sample-app-harness" \
+                        --tag "atltvri/sample-app-harness:hrns-sha-$commit" .
               - step:
                   name: Smoke test container
                   identifier: smoke_test_container
